@@ -9,7 +9,7 @@ Slz, Brasil
 ## Sobre mim
 
 - 💻 Me aventurando pelo mundo da programação.
-- 🎓 Graduanda em Design e estudante de programação pelo programa Trilhas da Secti.
+- 🎓 Graduanda em Design e estudante de programação pelo programa Trilhas.
 - 🌱 Aprendendo mais sobre JavaScript, TypeScript e React.
 
 ## Minhas Skills
