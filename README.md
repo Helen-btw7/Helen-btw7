@@ -1,6 +1,6 @@
 ## Helen Nóbrega
 
-**Desenvolvedora Frontend e Designer · Html · Css· JavaScript**\
+**Desenvolvedora Frontend e Designer · Html · Css· JavaScript · React ·**\
 Slz, Brasil 
 
 <a href="www.linkedin.com/in/helen-nobrega-" title="LinkedIn">
